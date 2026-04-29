@@ -28,7 +28,11 @@ export default function Home() {
               aria-label="Facebook"
               className="flex h-8 w-8 items-center justify-center rounded-full border border-[#c49e78]/60 text-[#c49e78] transition-colors hover:border-[#d9b690] hover:text-[#d9b690]"
             >
-              <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24">
+              <svg
+                className="h-3.5 w-3.5"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
                 <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
               </svg>
             </a>
@@ -37,7 +41,11 @@ export default function Home() {
               aria-label="LinkedIn"
               className="flex h-8 w-8 items-center justify-center rounded-full border border-[#c49e78]/60 text-[#c49e78] transition-colors hover:border-[#d9b690] hover:text-[#d9b690]"
             >
-              <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24">
+              <svg
+                className="h-3.5 w-3.5"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
                 <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
                 <circle cx="4" cy="4" r="2" />
               </svg>
@@ -47,7 +55,11 @@ export default function Home() {
               aria-label="YouTube"
               className="flex h-8 w-8 items-center justify-center rounded-full border border-[#c49e78]/60 text-[#c49e78] transition-colors hover:border-[#d9b690] hover:text-[#d9b690]"
             >
-              <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24">
+              <svg
+                className="h-3.5 w-3.5"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
                 <path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
                 <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
               </svg>
@@ -104,8 +116,24 @@ export default function Home() {
         <div className="absolute inset-0 bg-[#11151b]/65" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.08),transparent_55%)]" />
 
-        <div className="pointer-events-none absolute inset-y-0 left-[-210px] w-[440px] rounded-full border-[34px] border-[#c49e78]/30 sm:left-[-170px] sm:w-[520px] lg:left-[-130px] lg:w-[600px]" />
-        <div className="pointer-events-none absolute inset-y-0 right-[-210px] w-[440px] rounded-full border-[34px] border-[#c49e78]/30 sm:right-[-170px] sm:w-[520px] lg:right-[-130px] lg:w-[600px]" />
+        <div className="pointer-events-none absolute inset-y-0 left-[-210px] w-[440px] opacity-40 sm:left-[-170px] sm:w-[520px] lg:left-[-130px] lg:w-[19rem]">
+          <Image
+            src="/images/Vector1.png"
+            alt=""
+            fill
+            sizes="(min-width: 1024px) 19rem, (min-width: 640px) 520px, 440px"
+            className="object-contain object-right"
+          />
+        </div>
+        <div className="pointer-events-none absolute inset-y-0 right-[-210px] w-[440px] opacity-40 sm:right-[-170px] sm:w-[520px] lg:right-[-130px] lg:w-[19rem]">
+          <Image
+            src="/images/Vector.png"
+            alt=""
+            fill
+            sizes="(min-width: 1024px) 19rem, (min-width: 640px) 520px, 440px"
+            className="object-contain object-left"
+          />
+        </div>
 
         <div className="relative z-10 mx-auto w-full max-w-[1440px]">
           <div className="mx-auto max-w-4xl rounded-[28px] border border-white/18 bg-white/6 px-6 py-12 text-center shadow-[0_30px_90px_rgba(0,0,0,0.25)] backdrop-blur-[3px] sm:px-10 sm:py-14 lg:px-16 lg:py-16">
@@ -115,8 +143,8 @@ export default function Home() {
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-[#efe6db]/85 sm:text-[1.15rem]">
-              Divorce &amp; Family Law Attorneys Serving Durham, Raleigh, Cary, the
-              Triangle, and Throughout North Carolina.
+              Divorce &amp; Family Law Attorneys Serving Durham, Raleigh, Cary,
+              the Triangle, and Throughout North Carolina.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3 text-[#c49e78]">
